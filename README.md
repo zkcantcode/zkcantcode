@@ -1,12 +1,12 @@
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=7371FC&height=120&section=header&reversal=true&animation=fadeIn" alt="" />
 
 <p align="center">
-  <a href="https://github.com/mzhnk">
-    <img src="https://wsrv.nl/?url=https://github.com/mzhnk.png&w=280&h=280&fit=cover&mask=circle" width="130" alt="mzhnk profile photo" />
+  <a href="https://github.com/zkcantcode">
+    <img src="https://wsrv.nl/?url=https://github.com/zkcantcode.png&w=280&h=280&fit=cover&mask=circle" width="130" alt="zkcantcode profile photo" />
   </a>
 </p>
 
-<h2 align="center">mzhnk</h2>
+<h2 align="center">ZK</h2>
 
 <p align="center">
   <sub><b>Software that has to keep working in the real world</b></sub>
@@ -16,8 +16,8 @@
   <img src="https://img.shields.io/badge/Student_Developer-Indonesia-023E8A?style=flat-square" alt="Student developer, Indonesia" />
   <img src="https://img.shields.io/badge/Focus-AI_·_Web_·_Embedded_·_Robotics-023E8A?style=flat-square" alt="Focus: AI, web, embedded, robotics" />
   <img src="https://img.shields.io/badge/Mode-Building_in_public-023E8A?style=flat-square" alt="Building in public" />
-  <img src="https://img.shields.io/github/followers/mzhnk?style=flat-square&label=Followers&color=023E8A" alt="GitHub followers" />
-  <img src="https://komarev.com/ghpvc/?username=mzhnk&color=023E8A&style=flat-square&label=Views" alt="Profile views" />
+  <img src="https://img.shields.io/github/followers/zkcantcode?style=flat-square&label=Followers&color=023E8A" alt="GitHub followers" />
+  <img src="https://komarev.com/ghpvc/?username=zkcantcode&color=023E8A&style=flat-square&label=Views" alt="Profile views" />
 </p>
 
 <p align="center">
@@ -43,7 +43,7 @@ What I care about beyond "it works": how state is shared, how failures are handl
 
 ```yaml
 whoami:
-  handle: mzhnk
+  handle: zkcantcode
   from: Indonesia
   role: student developer
   interests: [AI, web, embedded systems, robotics]
@@ -132,17 +132,17 @@ flowchart LR
   </tr>
   <tr>
     <td><b>Repo</b></td>
-    <td><a href="https://github.com/mzhnk/ai-pet-robot">github.com/mzhnk/ai-pet-robot</a></td>
+    <td><a href="https://github.com/zkcantcode/ai-pet-robot">github.com/zkcantcode/ai-pet-robot</a></td>
   </tr>
 </table>
 
 <p align="center">
-  <a href="https://github.com/mzhnk/ai-pet-robot">
-    <img src="https://github-stats-extended.vercel.app/api/pin/?username=mzhnk&repo=ai-pet-robot&theme=dark&hide_border=false&title_color=00AFC2&text_color=8B949E&icon_color=00AFC2&bg_color=0D1117&border_color=164A55&border_radius=10" alt="ai-pet-robot repository card" />
+  <a href="https://github.com/zkcantcode/ai-pet-robot">
+    <img src="https://github-stats-extended.vercel.app/api/pin/?username=zkcantcode&repo=ai-pet-robot&theme=dark&hide_border=false&title_color=00AFC2&text_color=8B949E&icon_color=00AFC2&bg_color=0D1117&border_color=164A55&border_radius=10" alt="ai-pet-robot repository card" />
   </a>
   <br>
-  <img src="https://img.shields.io/github/last-commit/mzhnk/ai-pet-robot?style=flat-square&label=Last+commit&color=0F6675" alt="ai-pet-robot last commit" />
-  <img src="https://img.shields.io/github/languages/top/mzhnk/ai-pet-robot?style=flat-square&color=0F6675" alt="ai-pet-robot top language" />
+  <img src="https://img.shields.io/github/last-commit/zkcantcode/ai-pet-robot?style=flat-square&label=Last+commit&color=0F6675" alt="ai-pet-robot last commit" />
+  <img src="https://img.shields.io/github/languages/top/zkcantcode/ai-pet-robot?style=flat-square&color=0F6675" alt="ai-pet-robot top language" />
 </p>
 
 <br>
@@ -183,17 +183,17 @@ index.html  (690 lines)   ──▶   20 ES Modules
   </tr>
   <tr>
     <td><b>Repo</b></td>
-    <td><a href="https://github.com/mzhnk/periodic-table">github.com/mzhnk/periodic-table</a></td>
+    <td><a href="https://github.com/zkcantcode/periodic-table">github.com/zkcantcode/periodic-table</a></td>
   </tr>
 </table>
 
 <p align="center">
-  <a href="https://github.com/mzhnk/periodic-table">
-    <img src="https://github-stats-extended.vercel.app/api/pin/?username=mzhnk&repo=periodic-table&theme=dark&hide_border=false&title_color=00AFC2&text_color=8B949E&icon_color=00AFC2&bg_color=0D1117&border_color=164A55&border_radius=10" alt="periodic-table repository card" />
+  <a href="https://github.com/zkcantcode/periodic-table">
+    <img src="https://github-stats-extended.vercel.app/api/pin/?username=zkcantcode&repo=periodic-table&theme=dark&hide_border=false&title_color=00AFC2&text_color=8B949E&icon_color=00AFC2&bg_color=0D1117&border_color=164A55&border_radius=10" alt="periodic-table repository card" />
   </a>
   <br>
-  <img src="https://img.shields.io/github/last-commit/mzhnk/periodic-table?style=flat-square&label=Last+commit&color=0F6675" alt="periodic-table last commit" />
-  <img src="https://img.shields.io/github/languages/top/mzhnk/periodic-table?style=flat-square&color=0F6675" alt="periodic-table top language" />
+  <img src="https://img.shields.io/github/last-commit/zkcantcode/periodic-table?style=flat-square&label=Last+commit&color=0F6675" alt="periodic-table last commit" />
+  <img src="https://img.shields.io/github/languages/top/zkcantcode/periodic-table?style=flat-square&color=0F6675" alt="periodic-table top language" />
 </p>
 
 ---
@@ -281,19 +281,19 @@ index.html  (690 lines)   ──▶   20 ES Modules
 ## Activity
 
 <p align="center">
-  <img height="170" src="https://github-stats-extended.vercel.app/api?username=mzhnk&show_icons=true&theme=dark&hide_border=false&include_all_commits=true&count_private=false&title_color=00AFC2&text_color=8B949E&icon_color=00AFC2&bg_color=0D1117&border_color=164A55&border_radius=10" alt="GitHub stats" />
+  <img height="170" src="https://github-stats-extended.vercel.app/api?username=zkcantcode&show_icons=true&theme=dark&hide_border=false&include_all_commits=true&count_private=false&title_color=00AFC2&text_color=8B949E&icon_color=00AFC2&bg_color=0D1117&border_color=164A55&border_radius=10" alt="GitHub stats" />
   <picture>
-    <source media="(max-width: 480px)" srcset="https://github-readme-stats.shion.dev/api/top-langs/?username=mzhnk&layout=compact&theme=dark&hide_border=false&langs_count=5&title_color=00AFC2&text_color=8B949E&icon_color=00AFC2&bg_color=0D1117&border_color=164A55&border_radius=10" />
-    <img height="170" src="https://github-readme-stats.shion.dev/api/top-langs/?username=mzhnk&layout=compact&theme=dark&hide_border=false&langs_count=8&title_color=00AFC2&text_color=8B949E&icon_color=00AFC2&bg_color=0D1117&border_color=164A55&border_radius=10" alt="Most used languages" />
+    <source media="(max-width: 480px)" srcset="https://github-readme-stats.shion.dev/api/top-langs/?username=zkcantcode&layout=compact&theme=dark&hide_border=false&langs_count=5&title_color=00AFC2&text_color=8B949E&icon_color=00AFC2&bg_color=0D1117&border_color=164A55&border_radius=10" />
+    <img height="170" src="https://github-readme-stats.shion.dev/api/top-langs/?username=zkcantcode&layout=compact&theme=dark&hide_border=false&langs_count=8&title_color=00AFC2&text_color=8B949E&icon_color=00AFC2&bg_color=0D1117&border_color=164A55&border_radius=10" alt="Most used languages" />
   </picture>
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=mzhnk&theme=dark&hide_border=false&background=0D1117&border=164A55&stroke=164A55&ring=00AFC2&fire=00AFC2&currStreakLabel=00AFC2&sideLabels=8B949E&currStreakNum=DDE3F0&sideNums=DDE3F0&dates=6E7890&border_radius=10" alt="Contribution streak" />
+  <img src="https://streak-stats.demolab.com?user=zkcantcode&theme=dark&hide_border=false&background=0D1117&border=164A55&stroke=164A55&ring=00AFC2&fire=00AFC2&currStreakLabel=00AFC2&sideLabels=8B949E&currStreakNum=DDE3F0&sideNums=DDE3F0&dates=6E7890&border_radius=10" alt="Contribution streak" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=mzhnk&bg_color=0D1117&color=8B949E&line=00AFC2&point=E6F7FA&area=true&area_color=0F6675&hide_border=true&radius=10" alt="Contribution activity graph" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=zkcantcode&bg_color=0D1117&color=8B949E&line=00AFC2&point=E6F7FA&area=true&area_color=0F6675&hide_border=true&radius=10" alt="Contribution activity graph" />
 </p>
 
 ---
@@ -305,9 +305,9 @@ index.html  (690 lines)   ──▶   20 ES Modules
 > Happy to talk about embedded systems, robotics, or web architecture. Email is the best way to reach me.
 
 <p align="center">
-  <a href="https://github.com/mzhnk"><img src="https://img.shields.io/badge/GitHub-mzhnk-0F6675?style=for-the-badge&logo=github&logoColor=E6F7FA" alt="GitHub" /></a>
+  <a href="https://github.com/zkcantcode"><img src="https://img.shields.io/badge/GitHub-zkcantcode-0F6675?style=for-the-badge&logo=github&logoColor=E6F7FA" alt="GitHub" /></a>
   <a href="mailto:zihankholidi@gmail.com"><img src="https://img.shields.io/badge/Email-Say_hello-0F6675?style=for-the-badge&logo=gmail&logoColor=E6F7FA" alt="Email" /></a>
-  <a href="https://www.linkedin.com/in/mzhnk"><img src="https://img.shields.io/badge/LinkedIn-mzhnk-0F6675?style=for-the-badge" alt="LinkedIn" /></a>
+  <a href="https://www.linkedin.com/in/zkcantcode"><img src="https://img.shields.io/badge/LinkedIn-zkcantcode-0F6675?style=for-the-badge" alt="LinkedIn" /></a>
   <a href="https://instagram.com/mzkx2201"><img src="https://img.shields.io/badge/Instagram-mzkx2201-0F6675?style=for-the-badge&logo=instagram&logoColor=E6F7FA" alt="Instagram" /></a>
 </p>
 
