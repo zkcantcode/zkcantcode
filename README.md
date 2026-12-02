@@ -41,19 +41,6 @@ What I care about beyond "it works": how state is shared, how failures are handl
 > [!NOTE]
 > **Building in public.** Everything below is work in progress. I write down what broke as well as what worked.
 
-```yaml
-whoami:
-  handle: zkcantcode
-  from: Indonesia
-  role: student developer
-  interests: [AI, web, embedded systems, robotics]
-  building_now:
-    - AI Pet Robot (V2, "Make It Aware")
-    - 3D Periodic Table
-  learning: [TypeScript, React, Next.js, Tailwind, PostgreSQL, Prisma, shadcn/ui, Zod]
-  principle: "Failures teach more than wins. Document both."
-```
-
 ---
 
 <a id="projects"></a>
