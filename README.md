@@ -307,7 +307,7 @@ index.html  (690 lines)   ──▶   20 ES Modules
 <p align="center">
   <a href="https://github.com/zkcantcode"><img src="https://img.shields.io/badge/GitHub-zkcantcode-0F6675?style=for-the-badge&logo=github&logoColor=E6F7FA" alt="GitHub" /></a>
   <a href="mailto:zihankholidi@gmail.com"><img src="https://img.shields.io/badge/Email-Say_hello-0F6675?style=for-the-badge&logo=gmail&logoColor=E6F7FA" alt="Email" /></a>
-  <a href="https://www.linkedin.com/in/zkcantcode"><img src="https://img.shields.io/badge/LinkedIn-zkcantcode-0F6675?style=for-the-badge" alt="LinkedIn" /></a>
+  <a href="https://www.linkedin.com/in/mzhnk"><img src="https://img.shields.io/badge/LinkedIn-mzhnk-0F6675?style=for-the-badge" alt="LinkedIn" /></a>
   <a href="https://instagram.com/mzkx2201"><img src="https://img.shields.io/badge/Instagram-mzkx2201-0F6675?style=for-the-badge&logo=instagram&logoColor=E6F7FA" alt="Instagram" /></a>
 </p>
 
